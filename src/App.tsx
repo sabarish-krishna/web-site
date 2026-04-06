@@ -363,7 +363,7 @@ export default function App() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-orange-100 uppercase tracking-wider">Call Us</p>
-                  <p className="text-xl font-bold">+91 98765 43210</p>
+                  <p className="text-xl font-bold">+91 8610459311</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
@@ -372,7 +372,7 @@ export default function App() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-orange-100 uppercase tracking-wider">Email Us</p>
-                  <p className="text-xl font-bold">support@pawsandtails.com</p>
+                  <p className="text-xl font-bold">sabarishkrishna452@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
@@ -381,7 +381,7 @@ export default function App() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-orange-100 uppercase tracking-wider">Visit Us</p>
-                  <p className="text-xl font-bold">123 Pet Lane, Mumbai, India</p>
+                  <p className="text-xl font-bold">Coimbatore, Tamil Nadu, India</p>
                 </div>
               </div>
             </div>
